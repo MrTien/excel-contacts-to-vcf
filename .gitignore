@@ -1,0 +1,17 @@
+# Contact data and generated imports
+*.vcf
+*.xlsx
+*.xls
+
+# Local scratch and test data
+work/
+tmp/
+temp/
+*.tmp
+*.sed
+*.cab
+*.log
+
+# Windows metadata
+Thumbs.db
+Desktop.ini
